@@ -15,8 +15,8 @@ My work centers on data ingestion, ETL/ELT, incremental processing, data warehou
 
 **Programming**
 
+![SQL](https://custom-icon-badges.demolab.com/badge/SQL-E38C00.svg?style=flat-square&logo=database&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
 
 **Cloud & data platforms**
 

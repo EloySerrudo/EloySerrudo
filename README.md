@@ -1,23 +1,62 @@
-# Hi there, My name is Eloy! 👋
+# Hi there, I'm Eloy Serrudo
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=eloyserrudo&label=Profile%20views&color=0e75b6&style=flat" alt="eloyserrudo" /> </p>
+**Data Engineering | Python & SQL | Cloud Data Platforms**
 
-I'm a Biomedical Engineer passionate about computational neuroscience and software development for data analysis. I love exploring how technology can help us better understand the human brain. Some of the areas I am interested in include:
+I'm a Biomedical and Data Engineer with a background in programming, and data analysis, currently focused on building data pipelines and analytical data platforms.
 
-- 📊 **Data analytics**: I enjoy working with large datasets and discovering hidden patterns.
-- 💻 **Python development**: I use Python to develop applications and perform neural model simulations.
-- 💻 **R programing**: I learned how to use R at a bioinformatics internship in Genomics at the Friedrich Schiller University in Jena.
-- 💻 **C development**: I have experience in the use of C in microcontroller programming.
-- 💻 **Matlab programming**: I have used Matlab in mathematical computations and the use of digital filters.
-- 🧠 **Computational neuroscience**: I am learning about brain models and neural simulations.
+My work centers on data ingestion, ETL/ELT, incremental processing, data warehousing, and dimensional modeling. I'm developing practical experience with AWS, Snowflake, Databricks, and dbt, while expanding my skills in distributed data processing and workflow orchestration.
 
-<h3 align="left">Contact:</h3>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/eloy-serrudo-careaga/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-475569?style=flat-square)](mailto:ricardo_serrudo@protonmail.com)
 
-- 🌍 [LinkedIn](https://www.linkedin.com/in/eloy-serrudo-careaga/)
-- 📧 Mail: [sce0017952@est.univalle.edu](mailto:sce0017952@est.univalle.edu)
+---
 
-Feel free to contact me to collaborate or just to talk about science and technology!
+## Technical Stack
 
+**Programming**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.iso.org/standard/76583.html" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/331760/sql-database-generic.svg" alt="sql" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://r-project.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/R_logo.svg" alt="r" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> </p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
+
+**Cloud & data platforms**
+
+![AWS S3](https://img.shields.io/badge/AWS-S3-FF9900?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-PostgreSQL-087F5B?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Data transformation & engineering**
+
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Jinja](https://img.shields.io/badge/Jinja-B41717?style=flat-square&logo=jinja&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0073C7?style=flat-square)
+
+**Development tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
+
+---
+
+## Engineering Focus
+
+- **Data ingestion:** relational databases, managed connectors, and batch and incremental loading.
+- **Data architecture:** ELT, data warehouses, lakehouse platforms, and Medallion Architecture.
+- **Data modeling:** relational and dimensional modeling, fact and dimension tables, and historical data tracking.
+- **Pipeline reliability:** data quality, idempotency, reproducibility, and workflow orchestration.
+
+## Beyond Data Engineering
+
+My background in Biomedical Engineering and medical studies shapes my interest in applying data engineering to healthcare, bioinformatics, and scientific research.
+
+## Let's Connect
+
+Feel free to contact me to collaborate in Data Engineering and Analytics Engineering projects, involving data infrastructure, cloud data platforms, and the development of reliable data pipelines.
+
+- [LinkedIn](https://www.linkedin.com/in/eloy-serrudo-careaga/)
+- [Email](mailto:ricardo_serrudo@protonmail.com)
